@@ -1,5 +1,18 @@
 # SEC Exam Papers (public mirror)
 
+## Layout
+
+Browse here:
+
+```
+{english|irish}/{lc|jc}/{subject}/{year}/paper-*.pdf
+{english|irish}/{lc|jc}/{subject}/{year}/marking-scheme-*.pdf
+```
+
+Bilingual papers appear in both language folders. `catalogue.json` lists every file and each paper's marking scheme; `REPORT.md` has the counts.
+
+The top-level `lc/` and `jc/` folders and `manifest.json` are unchanged in structure because the study app reads those paths. Keep them until the app is updated.
+
 A deduplicated mirror of official Irish State Examinations Commission (SEC)
 past exam papers, for use by the [Simple Study](https://github.com/) app's
 Past Papers feature.

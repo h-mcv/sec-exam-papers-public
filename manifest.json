@@ -16262,5 +16262,675 @@
     "file": "lc/italian/2022/sec-marking-schemes/LC013GLP000EV.pdf",
     "bytes": 328198,
     "sourceUrl": "https://www.examinations.ie/archive/markingschemes/2022/LC013GLP000EV.pdf"
+  },
+  {
+    "level": "lc",
+    "subjectId": "arabic",
+    "subjectName": "Arabic",
+    "year": 2026,
+    "label": "Higher Level",
+    "language": "english-version",
+    "file": "lc/arabic/2026/paper-higher-level-ev.pdf",
+    "bytes": 1453322
+  },
+  {
+    "level": "lc",
+    "subjectId": "arabic",
+    "subjectName": "Arabic",
+    "year": 2026,
+    "label": "Ordinary Level",
+    "language": "english-version",
+    "file": "lc/arabic/2026/paper-ordinary-level-ev.pdf",
+    "bytes": 3180470
+  },
+  {
+    "level": "lc",
+    "subjectId": "art",
+    "subjectName": "Art",
+    "year": 2026,
+    "label": "Picture/Illustration / Higher Level",
+    "language": "bilingual-version",
+    "file": "lc/art/2026/paper-picture-illustration-higher-level-bv.pdf",
+    "bytes": 11515206
+  },
+  {
+    "level": "lc",
+    "subjectId": "art",
+    "subjectName": "Art",
+    "year": 2026,
+    "label": "Ordinary Level",
+    "language": "english-version",
+    "file": "lc/art/2026/paper-ordinary-level-ev.pdf",
+    "bytes": 495027
+  },
+  {
+    "level": "lc",
+    "subjectId": "art",
+    "subjectName": "Art",
+    "year": 2026,
+    "label": "Picture/Illustration / Ordinary Level",
+    "language": "bilingual-version",
+    "file": "lc/art/2026/paper-picture-illustration-ordinary-level-bv.pdf",
+    "bytes": 10751958
+  },
+  {
+    "level": "lc",
+    "subjectId": "bulgarian",
+    "subjectName": "Bulgarian",
+    "year": 2026,
+    "label": "Higher Level",
+    "language": "english-version",
+    "file": "lc/bulgarian/2026/paper-higher-level-ev.pdf",
+    "bytes": 463166
+  },
+  {
+    "level": "lc",
+    "subjectId": "classical-studies",
+    "subjectName": "Classical Studies",
+    "year": 2026,
+    "label": "Ordinary Level",
+    "language": "english-version",
+    "file": "lc/classical-studies/2026/paper-ordinary-level-ev.pdf",
+    "bytes": 471945
+  },
+  {
+    "level": "lc",
+    "subjectId": "classical-studies",
+    "subjectName": "Classical Studies",
+    "year": 2026,
+    "label": "Picture/Illustration / Ordinary Level",
+    "language": "bilingual-version",
+    "file": "lc/classical-studies/2026/paper-picture-illustration-ordinary-level-bv.pdf",
+    "bytes": 6559446
+  },
+  {
+    "level": "lc",
+    "subjectId": "croatian",
+    "subjectName": "Croatian",
+    "year": 2026,
+    "label": "Higher Level",
+    "language": "english-version",
+    "file": "lc/croatian/2026/paper-higher-level-ev.pdf",
+    "bytes": 567000
+  },
+  {
+    "level": "lc",
+    "subjectId": "czech",
+    "subjectName": "Czech",
+    "year": 2026,
+    "label": "Higher Level",
+    "language": "english-version",
+    "file": "lc/czech/2026/paper-higher-level-ev.pdf",
+    "bytes": 449276
+  },
+  {
+    "level": "lc",
+    "subjectId": "dutch",
+    "subjectName": "Dutch",
+    "year": 2026,
+    "label": "Higher Level",
+    "language": "english-version",
+    "file": "lc/dutch/2026/paper-higher-level-ev.pdf",
+    "bytes": 447426
+  },
+  {
+    "level": "lc",
+    "subjectId": "geography",
+    "subjectName": "Geography",
+    "year": 2026,
+    "label": "Source Paper / Common Level",
+    "language": "english-version",
+    "file": "lc/geography/2026/paper-source-paper-common-level-ev.pdf",
+    "bytes": 4131805
+  },
+  {
+    "level": "lc",
+    "subjectId": "german",
+    "subjectName": "German",
+    "year": 2026,
+    "label": "Ordinary Level",
+    "language": "bilingual-version",
+    "file": "lc/german/2026/paper-ordinary-level-bv.pdf",
+    "bytes": 2956705
+  },
+  {
+    "level": "lc",
+    "subjectId": "german",
+    "subjectName": "German",
+    "year": 2026,
+    "label": "Aural Paper / Ordinary Level",
+    "language": "bilingual-version",
+    "file": "lc/german/2026/paper-aural-paper-ordinary-level-bv.pdf",
+    "bytes": 546197
+  },
+  {
+    "level": "lc",
+    "subjectId": "history-early-modern",
+    "subjectName": "History (Early Modern)",
+    "year": 2026,
+    "label": "Ordinary Level",
+    "language": "english-version",
+    "file": "lc/history-early-modern/2026/paper-ordinary-level-ev.pdf",
+    "bytes": 802929
+  },
+  {
+    "level": "lc",
+    "subjectId": "history-early-modern",
+    "subjectName": "History (Early Modern)",
+    "year": 2026,
+    "label": "Higher Level",
+    "language": "english-version",
+    "file": "lc/history-early-modern/2026/paper-higher-level-ev.pdf",
+    "bytes": 954740
+  },
+  {
+    "level": "lc",
+    "subjectId": "home-economics",
+    "subjectName": "Home Economics S & S",
+    "year": 2026,
+    "label": "Section B&C / Higher Level",
+    "language": "english-version",
+    "file": "lc/home-economics/2026/paper-section-b-c-higher-level-ev.pdf",
+    "bytes": 807260
+  },
+  {
+    "level": "lc",
+    "subjectId": "home-economics",
+    "subjectName": "Home Economics S & S",
+    "year": 2026,
+    "label": "Section A / Ordinary Level",
+    "language": "english-version",
+    "file": "lc/home-economics/2026/paper-section-a-ordinary-level-ev.pdf",
+    "bytes": 693944
+  },
+  {
+    "level": "lc",
+    "subjectId": "home-economics",
+    "subjectName": "Home Economics S & S",
+    "year": 2026,
+    "label": "Section B&C / Ordinary Level",
+    "language": "english-version",
+    "file": "lc/home-economics/2026/paper-section-b-c-ordinary-level-ev.pdf",
+    "bytes": 1166007
+  },
+  {
+    "level": "lc",
+    "subjectId": "hungarian",
+    "subjectName": "Hungarian",
+    "year": 2026,
+    "label": "Higher Level",
+    "language": "english-version",
+    "file": "lc/hungarian/2026/paper-higher-level-ev.pdf",
+    "bytes": 436891
+  },
+  {
+    "level": "lc",
+    "subjectId": "irish",
+    "subjectName": "Irish",
+    "year": 2026,
+    "label": "Paper Two / Higher Level",
+    "language": "irish-version",
+    "file": "lc/irish/2026/paper-paper-two-higher-level-iv.pdf",
+    "bytes": 983280
+  },
+  {
+    "level": "lc",
+    "subjectId": "irish",
+    "subjectName": "Irish",
+    "year": 2026,
+    "label": "Paper Two / Ordinary Level",
+    "language": "irish-version",
+    "file": "lc/irish/2026/paper-paper-two-ordinary-level-iv.pdf",
+    "bytes": 1728897
+  },
+  {
+    "level": "lc",
+    "subjectId": "italian",
+    "subjectName": "Italian",
+    "year": 2026,
+    "label": "Ordinary Level",
+    "language": "bilingual-version",
+    "file": "lc/italian/2026/paper-ordinary-level-bv.pdf",
+    "bytes": 2007206
+  },
+  {
+    "level": "lc",
+    "subjectId": "italian",
+    "subjectName": "Italian",
+    "year": 2026,
+    "label": "Aural Paper / Ordinary Level",
+    "language": "bilingual-version",
+    "file": "lc/italian/2026/paper-aural-paper-ordinary-level-bv.pdf",
+    "bytes": 945569
+  },
+  {
+    "level": "lc",
+    "subjectId": "japanese",
+    "subjectName": "Japanese",
+    "year": 2026,
+    "label": "Ordinary Level",
+    "language": "bilingual-version",
+    "file": "lc/japanese/2026/paper-ordinary-level-bv.pdf",
+    "bytes": 2045273
+  },
+  {
+    "level": "lc",
+    "subjectId": "japanese",
+    "subjectName": "Japanese",
+    "year": 2026,
+    "label": "Aural Paper / Ordinary Level",
+    "language": "bilingual-version",
+    "file": "lc/japanese/2026/paper-aural-paper-ordinary-level-bv.pdf",
+    "bytes": 1150118
+  },
+  {
+    "level": "lc",
+    "subjectId": "latvian",
+    "subjectName": "Latvian",
+    "year": 2026,
+    "label": "Higher Level",
+    "language": "english-version",
+    "file": "lc/latvian/2026/paper-higher-level-ev.pdf",
+    "bytes": 461592
+  },
+  {
+    "level": "lc",
+    "subjectId": "link-modules",
+    "subjectName": "Link Modules",
+    "year": 2026,
+    "label": "Common Level",
+    "language": "english-version",
+    "file": "lc/link-modules/2026/paper-common-level-ev.pdf",
+    "bytes": 521188
+  },
+  {
+    "level": "lc",
+    "subjectId": "lithuanian",
+    "subjectName": "Lithuanian",
+    "year": 2026,
+    "label": "Aural Paper / Higher Level",
+    "language": "english-version",
+    "file": "lc/lithuanian/2026/paper-aural-paper-higher-level-ev.pdf",
+    "bytes": 914179
+  },
+  {
+    "level": "lc",
+    "subjectId": "lithuanian",
+    "subjectName": "Lithuanian",
+    "year": 2026,
+    "label": "Ordinary Level",
+    "language": "english-version",
+    "file": "lc/lithuanian/2026/paper-ordinary-level-ev.pdf",
+    "bytes": 1586584
+  },
+  {
+    "level": "lc",
+    "subjectId": "lithuanian",
+    "subjectName": "Lithuanian",
+    "year": 2026,
+    "label": "Aural Paper / Ordinary Level",
+    "language": "english-version",
+    "file": "lc/lithuanian/2026/paper-aural-paper-ordinary-level-ev.pdf",
+    "bytes": 417700
+  },
+  {
+    "level": "jc",
+    "subjectId": "maths",
+    "subjectName": "Mathematics",
+    "year": 2026,
+    "label": "Ordinary Level",
+    "language": "english-version",
+    "file": "jc/maths/2026/paper-ordinary-level-ev.pdf",
+    "bytes": 584095
+  },
+  {
+    "level": "lc",
+    "subjectId": "lithuanian",
+    "subjectName": "Lithuanian",
+    "year": 2026,
+    "label": "Higher Level",
+    "language": "english-version",
+    "file": "lc/lithuanian/2026/paper-higher-level-ev.pdf",
+    "bytes": 1245250
+  },
+  {
+    "level": "lc",
+    "subjectId": "mandarin",
+    "subjectName": "Mandarin Chinese",
+    "year": 2026,
+    "label": "Ordinary Level",
+    "language": "english-version",
+    "file": "lc/mandarin/2026/paper-ordinary-level-ev.pdf",
+    "bytes": 1883733
+  },
+  {
+    "level": "lc",
+    "subjectId": "mandarin",
+    "subjectName": "Mandarin Chinese",
+    "year": 2026,
+    "label": "Aural Paper / Ordinary Level",
+    "language": "english-version",
+    "file": "lc/mandarin/2026/paper-aural-paper-ordinary-level-ev.pdf",
+    "bytes": 913378
+  },
+  {
+    "level": "lc",
+    "subjectId": "modern-greek",
+    "subjectName": "Modern Greek",
+    "year": 2026,
+    "label": "Higher Level",
+    "language": "english-version",
+    "file": "lc/modern-greek/2026/paper-higher-level-ev.pdf",
+    "bytes": 481317
+  },
+  {
+    "level": "lc",
+    "subjectId": "music",
+    "subjectName": "Music",
+    "year": 2026,
+    "label": "Elective / Higher Level",
+    "language": "english-version",
+    "file": "lc/music/2026/paper-elective-higher-level-ev.pdf",
+    "bytes": 739597
+  },
+  {
+    "level": "lc",
+    "subjectId": "music",
+    "subjectName": "Music",
+    "year": 2026,
+    "label": "Listening / Higher Level",
+    "language": "english-version",
+    "file": "lc/music/2026/paper-listening-higher-level-ev.pdf",
+    "bytes": 855504
+  },
+  {
+    "level": "lc",
+    "subjectId": "music",
+    "subjectName": "Music",
+    "year": 2026,
+    "label": "Composing / Ordinary Level",
+    "language": "english-version",
+    "file": "lc/music/2026/paper-composing-ordinary-level-ev.pdf",
+    "bytes": 614283
+  },
+  {
+    "level": "lc",
+    "subjectId": "music",
+    "subjectName": "Music",
+    "year": 2026,
+    "label": "Listening / Ordinary Level",
+    "language": "english-version",
+    "file": "lc/music/2026/paper-listening-ordinary-level-ev.pdf",
+    "bytes": 720111
+  },
+  {
+    "level": "lc",
+    "subjectId": "pe",
+    "subjectName": "Physical Education",
+    "year": 2026,
+    "label": "Ordinary Level",
+    "language": "english-version",
+    "file": "lc/pe/2026/paper-ordinary-level-ev.pdf",
+    "bytes": 1303929
+  },
+  {
+    "level": "lc",
+    "subjectId": "polish",
+    "subjectName": "Polish",
+    "year": 2026,
+    "label": "Higher Level",
+    "language": "english-version",
+    "file": "lc/polish/2026/paper-higher-level-ev.pdf",
+    "bytes": 1332746
+  },
+  {
+    "level": "lc",
+    "subjectId": "polish",
+    "subjectName": "Polish",
+    "year": 2026,
+    "label": "Aural Paper / Higher Level",
+    "language": "english-version",
+    "file": "lc/polish/2026/paper-aural-paper-higher-level-ev.pdf",
+    "bytes": 416132
+  },
+  {
+    "level": "lc",
+    "subjectId": "polish",
+    "subjectName": "Polish",
+    "year": 2026,
+    "label": "Ordinary Level",
+    "language": "english-version",
+    "file": "lc/polish/2026/paper-ordinary-level-ev.pdf",
+    "bytes": 1824386
+  },
+  {
+    "level": "lc",
+    "subjectId": "polish",
+    "subjectName": "Polish",
+    "year": 2026,
+    "label": "Aural Paper / Ordinary Level",
+    "language": "english-version",
+    "file": "lc/polish/2026/paper-aural-paper-ordinary-level-ev.pdf",
+    "bytes": 407834
+  },
+  {
+    "level": "lc",
+    "subjectId": "politics-society",
+    "subjectName": "Politics and Society",
+    "year": 2026,
+    "label": "Ordinary Level",
+    "language": "english-version",
+    "file": "lc/politics-society/2026/paper-ordinary-level-ev.pdf",
+    "bytes": 2212920
+  },
+  {
+    "level": "lc",
+    "subjectId": "portuguese",
+    "subjectName": "Portuguese",
+    "year": 2026,
+    "label": "Higher Level",
+    "language": "english-version",
+    "file": "lc/portuguese/2026/paper-higher-level-ev.pdf",
+    "bytes": 1572764
+  },
+  {
+    "level": "lc",
+    "subjectId": "portuguese",
+    "subjectName": "Portuguese",
+    "year": 2026,
+    "label": "Aural Paper / Higher Level",
+    "language": "english-version",
+    "file": "lc/portuguese/2026/paper-aural-paper-higher-level-ev.pdf",
+    "bytes": 936794
+  },
+  {
+    "level": "lc",
+    "subjectId": "portuguese",
+    "subjectName": "Portuguese",
+    "year": 2026,
+    "label": "Ordinary Level",
+    "language": "english-version",
+    "file": "lc/portuguese/2026/paper-ordinary-level-ev.pdf",
+    "bytes": 1833615
+  },
+  {
+    "level": "lc",
+    "subjectId": "portuguese",
+    "subjectName": "Portuguese",
+    "year": 2026,
+    "label": "Aural Paper / Ordinary Level",
+    "language": "english-version",
+    "file": "lc/portuguese/2026/paper-aural-paper-ordinary-level-ev.pdf",
+    "bytes": 977197
+  },
+  {
+    "level": "lc",
+    "subjectId": "romanian",
+    "subjectName": "Romanian",
+    "year": 2026,
+    "label": "Higher Level",
+    "language": "english-version",
+    "file": "lc/romanian/2026/paper-higher-level-ev.pdf",
+    "bytes": 476699
+  },
+  {
+    "level": "lc",
+    "subjectId": "russian",
+    "subjectName": "Russian",
+    "year": 2026,
+    "label": "Higher Level",
+    "language": "bilingual-version",
+    "file": "lc/russian/2026/paper-higher-level-bv.pdf",
+    "bytes": 1085312
+  },
+  {
+    "level": "lc",
+    "subjectId": "russian",
+    "subjectName": "Russian",
+    "year": 2026,
+    "label": "Aural Paper / Higher Level",
+    "language": "bilingual-version",
+    "file": "lc/russian/2026/paper-aural-paper-higher-level-bv.pdf",
+    "bytes": 858592
+  },
+  {
+    "level": "lc",
+    "subjectId": "russian",
+    "subjectName": "Russian",
+    "year": 2026,
+    "label": "Ordinary Level",
+    "language": "bilingual-version",
+    "file": "lc/russian/2026/paper-ordinary-level-bv.pdf",
+    "bytes": 1133842
+  },
+  {
+    "level": "lc",
+    "subjectId": "russian",
+    "subjectName": "Russian",
+    "year": 2026,
+    "label": "Aural Paper / Ordinary Level",
+    "language": "bilingual-version",
+    "file": "lc/russian/2026/paper-aural-paper-ordinary-level-bv.pdf",
+    "bytes": 903276
+  },
+  {
+    "level": "lc",
+    "subjectId": "slovakian",
+    "subjectName": "Slovakian",
+    "year": 2026,
+    "label": "Higher Level",
+    "language": "english-version",
+    "file": "lc/slovakian/2026/paper-higher-level-ev.pdf",
+    "bytes": 502695
+  },
+  {
+    "level": "lc",
+    "subjectId": "spanish",
+    "subjectName": "Spanish",
+    "year": 2026,
+    "label": "Section B / Higher Level",
+    "language": "english-version",
+    "file": "lc/spanish/2026/paper-section-b-higher-level-ev.pdf",
+    "bytes": 238500
+  },
+  {
+    "level": "lc",
+    "subjectId": "spanish",
+    "subjectName": "Spanish",
+    "year": 2026,
+    "label": "Aural Paper / Higher Level",
+    "language": "english-version",
+    "file": "lc/spanish/2026/paper-aural-paper-higher-level-ev.pdf",
+    "bytes": 377469
+  },
+  {
+    "level": "lc",
+    "subjectId": "spanish",
+    "subjectName": "Spanish",
+    "year": 2026,
+    "label": "Ordinary Level",
+    "language": "english-version",
+    "file": "lc/spanish/2026/paper-ordinary-level-ev.pdf",
+    "bytes": 2094474
+  },
+  {
+    "level": "lc",
+    "subjectId": "spanish",
+    "subjectName": "Spanish",
+    "year": 2026,
+    "label": "Aural Paper / Ordinary Level",
+    "language": "english-version",
+    "file": "lc/spanish/2026/paper-aural-paper-ordinary-level-ev.pdf",
+    "bytes": 395017
+  },
+  {
+    "level": "lc",
+    "subjectId": "swedish",
+    "subjectName": "Swedish",
+    "year": 2026,
+    "label": "Higher Level",
+    "language": "english-version",
+    "file": "lc/swedish/2026/paper-higher-level-ev.pdf",
+    "bytes": 478286
+  },
+  {
+    "level": "lc",
+    "subjectId": "ukrainian",
+    "subjectName": "Ukrainian",
+    "year": 2026,
+    "label": "Higher Level",
+    "language": "english-version",
+    "file": "lc/ukrainian/2026/paper-higher-level-ev.pdf",
+    "bytes": 629377
+  },
+  {
+    "level": "jc",
+    "subjectId": "classical-studies",
+    "subjectName": "Classics",
+    "year": 2026,
+    "label": "Common Level",
+    "language": "english-version",
+    "file": "jc/classical-studies/2026/paper-common-level-ev.pdf",
+    "bytes": 13291835
+  },
+  {
+    "level": "jc",
+    "subjectId": "engineering",
+    "subjectName": "Engineering",
+    "year": 2026,
+    "label": "Common Level",
+    "language": "english-version",
+    "file": "jc/engineering/2026/paper-common-level-ev.pdf",
+    "bytes": 3949057
+  },
+  {
+    "level": "jc",
+    "subjectId": "irish-t1",
+    "subjectName": "Irish T1",
+    "year": 2026,
+    "label": "Higher Level",
+    "language": "irish-version",
+    "file": "jc/irish-t1/2026/paper-higher-level-iv.pdf",
+    "bytes": 1703074
+  },
+  {
+    "level": "jc",
+    "subjectId": "irish-t1",
+    "subjectName": "Irish T1",
+    "year": 2026,
+    "label": "Ordinary Level",
+    "language": "irish-version",
+    "file": "jc/irish-t1/2026/paper-ordinary-level-iv.pdf",
+    "bytes": 2184701
+  },
+  {
+    "level": "lc",
+    "subjectId": "accounting",
+    "subjectName": "Accounting",
+    "year": 2026,
+    "label": "Ordinary Level",
+    "language": "english-version",
+    "file": "lc/accounting/2026/paper-ordinary-level-ev.pdf",
+    "bytes": 961348
   }
 ]
